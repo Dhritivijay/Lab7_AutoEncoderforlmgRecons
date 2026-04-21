@@ -67,7 +67,7 @@ Observe training process and outputs
 (Add your repository link here)
 
 👩‍💻 Author
-Charvi B
+Dhriti vijay
 
 📌 Notes
 This is a basic implementation for learning purposes
